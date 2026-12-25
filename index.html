@@ -1,3 +1,4 @@
+<!-- Storcke64 Store — Linux Apps for Everyone (Updated with Royal Heirloom Checkers) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,7 +24,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      
+      background: var(--bg);
       color: var(--text);
       font-family: 'Nunito', sans-serif;
       font-weight: 400;
@@ -210,7 +211,7 @@
       padding: 14px 28px;
       border-radius: 12px;
       text-decoration: none;
-      
+      border: 2px solid var(--border);
       transition: transform 0.15s, border-color 0.15s;
     }
 
@@ -255,7 +256,7 @@
 
     .app-card {
       background: var(--surface);
-      
+      border: 2px solid var(--border);
       border-radius: 20px;
       padding: 28px;
       transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
@@ -290,9 +291,6 @@
       width: 120px; height: 120px;
       border-radius: 24px;
       object-fit: contain;
-      
-      
-      
       flex-shrink: 0;
     }
 
@@ -371,14 +369,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      
+      border: 2px solid var(--border);
       color: var(--muted);
       font-weight: 700;
       font-size: 0.85rem;
       padding: 11px 14px;
       border-radius: 10px;
       text-decoration: none;
-      
       transition: border-color 0.15s, color 0.15s;
     }
 
@@ -478,11 +475,11 @@
 
   <div class="hero-badge">🚀 Open Source · Free · Linux</div>
   <h1>Great apps for<br>the <span class="highlight">Linux desktop</span></h1>
-  <p>A curated  repository with independent Linux applications. Install anything in one click.</p>
+  <p>A curated repository with independent Linux applications. Install anything in one click.</p>
 
   <div class="hero-stats">
     <div class="stat">
-      <div class="stat-num">1</div>
+      <div class="stat-num">2</div>
       <div class="stat-label">Apps</div>
     </div>
     <div class="stat">
@@ -504,7 +501,7 @@
 <div class="section" id="apps">
   <div class="section-header">
     <div class="section-title">Featured Apps</div>
-    <span class="section-count">1 app</span>
+    <span class="section-count">2 apps</span>
   </div>
 
   <div class="app-grid">
@@ -532,6 +529,31 @@
         <a href="https://storcke64.github.io/hts-time/" class="btn-link" target="_blank">Info</a>
       </div>
     </div>
+
+    <div class="app-card">
+      <div class="app-card-top">
+        <img src="https://raw.githubusercontent.com/storcke64/checkers/v1.0.0/io.github.storcke64.checkers.png"
+             alt="Royal Heirloom Checkers"
+             class="app-icon"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="app-icon-placeholder" style="display:none">♟</div>
+        <div class="app-meta">
+          <h2>Royal Heirloom Checkers</h2>
+          <div class="app-id">io.github.storcke64.checkers</div>
+        </div>
+      </div>
+      <p class="app-desc">A desktop checkers game packaged as a Flatpak with a Python 3 wrapper around an HTML5 board interface for Linux desktops.</p>
+      <div class="app-tags">
+        <span class="tag tag-orange">Board Game</span>
+        <span class="tag tag-blue">Flatpak</span>
+        <span class="tag tag-green">MIT License</span>
+      </div>
+      <div class="app-card-actions">
+        <a href="https://github.com/storcke64/checkers/releases/download/v1.0.0/royal-checkers.flatpak" class="btn-install">Download .flatpak ↓</a>
+        <a href="https://github.com/storcke64/checkers" class="btn-link" target="_blank">GitHub</a>
+        <a href="https://github.com/storcke64/checkers/releases/tag/v1.0.0" class="btn-link" target="_blank">v1.0.0</a>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -540,7 +562,7 @@
   <p>Add the Storcke64 store to your system once and get all apps — plus automatic updates.</p>
   <div class="code-block">flatpak remote-add --user --if-not-exists --no-gpg-verify storcke64-hts https://storcke64.github.io/hts-time/
 </div>
-  <p style="font-size:0.85rem; opacity:0.75; margin:0">Then install: <code>flatpak install storcke64 com.storcke64.hts_time</code></p>
+  <p style="font-size:0.85rem; opacity:0.75; margin:0">Then install: <code>flatpak install storcke64 com.storcke64.hts_time</code> · Or install Checkers bundle: <code>flatpak install royal-checkers.flatpak</code></p>
 </div>
 
 <div style="text-align:center; padding: 40px 20px; position:relative; z-index:1;">
@@ -565,7 +587,7 @@
 </div>
 
 <footer>
-  <p>Made with ❤️ for the Linux community &nbsp;·&nbsp; <a href="https://github.com/storcke64">GitHub</a> &nbsp;·&nbsp; © 2026 Storcke64</p>
+  <p>Made with ❤️ for the Linux community  ·  <a href="https://github.com/storcke64">GitHub</a>  ·  © 2026 Storcke64</p>
 </footer>
 
 </body>
