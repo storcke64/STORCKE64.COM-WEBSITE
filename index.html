@@ -1,4 +1,4 @@
-<!-- Storcke64 Store — Linux Apps for Everyone (Updated with Royal Heirloom Checkers) -->
+<!-- Storcke64 Store — Linux Apps for Everyone (All 4 Flatpak Apps) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -303,7 +303,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2rem;
+      font-size: 2.5rem;
       flex-shrink: 0;
     }
 
@@ -319,6 +319,7 @@
       font-weight: 600;
       color: var(--muted);
       font-family: monospace;
+      word-break: break-all;
     }
 
     .app-desc {
@@ -417,7 +418,7 @@
       font-weight: 600;
       opacity: 0.9;
       margin-bottom: 24px;
-      max-width: 500px;
+      max-width: 680px;
     }
 
     .code-block {
@@ -430,7 +431,21 @@
       margin-bottom: 12px;
       overflow-x: auto;
       white-space: nowrap;
-      max-width: 640px;
+      max-width: 720px;
+    }
+
+    .install-list {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      margin: 0;
+      line-height: 1.9;
+    }
+
+    .install-list code {
+      background: rgba(0,0,0,0.2);
+      padding: 2px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
     }
 
     footer {
@@ -478,11 +493,11 @@
 
   <div class="hero-badge">🚀 Open Source · Free · Linux</div>
   <h1>Great apps for<br>the <span class="highlight">Linux desktop</span></h1>
-  <p>A curated repository with independent Linux applications. Install anything in one click.</p>
+  <p>A curated repository with independent Linux applications. Add the repo once and install any app.</p>
 
   <div class="hero-stats">
     <div class="stat">
-      <div class="stat-num">2</div>
+      <div class="stat-num">4</div>
       <div class="stat-label">Apps</div>
     </div>
     <div class="stat">
@@ -504,10 +519,11 @@
 <div class="section" id="apps">
   <div class="section-header">
     <div class="section-title">Featured Apps</div>
-    <span class="section-count">2 apps</span>
+    <span class="section-count">4 apps</span>
   </div>
 
   <div class="app-grid">
+    <!-- HTS Time System -->
     <div class="app-card">
       <div class="app-card-top">
         <img src="https://storcke64.github.io/flatpak-repo/icons/com.storcke64.hts_time.png"
@@ -527,12 +543,13 @@
         <span class="tag tag-green">MIT License</span>
       </div>
       <div class="app-card-actions">
-        <a href="https://storcke64.github.io/flatpak-repo/com.storcke64.hts_time.flatpakref" class="btn-install">Install ↓</a>
+        <a href="#add-repo" class="btn-install">Install ↓</a>
         <a href="https://github.com/storcke64/hts-time" class="btn-link" target="_blank">GitHub</a>
-        <a href="https://storcke64.github.io/flatpak-repo/" class="btn-link" target="_blank">Info</a>
+        <a href="https://storcke64.github.io/flatpak-repo/" class="btn-link" target="_blank">Repo</a>
       </div>
     </div>
 
+    <!-- Royal Heirloom Checkers -->
     <div class="app-card">
       <div class="app-card-top">
         <img src="https://raw.githubusercontent.com/storcke64/checkers/v1.0.0/io.github.storcke64.checkers.png"
@@ -542,7 +559,7 @@
         <div class="app-icon-placeholder" style="display:none">♟</div>
         <div class="app-meta">
           <h2>Royal Heirloom Checkers</h2>
-          <div class="app-id">io.github.storcke64.checkers</div>
+          <div class="app-id">com.storcke.checkers</div>
         </div>
       </div>
       <p class="app-desc">A classic, beautifully crafted checkers game designed for the Linux desktop. Easy to pick up, smooth to play, and built for timeless tabletop fun.</p>
@@ -552,9 +569,51 @@
         <span class="tag tag-green">MIT License</span>
       </div>
       <div class="app-card-actions">
-        <a href="https://storcke64.github.io/flatpak-repo/io.github.storcke64.checkers.flatpakref" class="btn-install">Install ↓</a>
+        <a href="#add-repo" class="btn-install">Install ↓</a>
         <a href="https://github.com/storcke64/checkers" class="btn-link" target="_blank">GitHub</a>
         <a href="https://github.com/storcke64/checkers/releases/tag/v1.0.0" class="btn-link" target="_blank">v1.0.0</a>
+      </div>
+    </div>
+
+    <!-- Easy Rename -->
+    <div class="app-card">
+      <div class="app-card-top">
+        <div class="app-icon-placeholder">✏️</div>
+        <div class="app-meta">
+          <h2>Easy Rename</h2>
+          <div class="app-id">io.github.storcke64.easyrename</div>
+        </div>
+      </div>
+      <p class="app-desc">A focused file renaming dialog with separate fields for the filename and extension, plus a live Before → After preview so you can rename files cleanly and fast.</p>
+      <div class="app-tags">
+        <span class="tag tag-orange">Utility</span>
+        <span class="tag tag-blue">Flatpak</span>
+        <span class="tag tag-green">GTK / Libadwaita</span>
+      </div>
+      <div class="app-card-actions">
+        <a href="#add-repo" class="btn-install">Install ↓</a>
+        <a href="https://github.com/storcke64/flatpak-repo" class="btn-link" target="_blank">Repo</a>
+      </div>
+    </div>
+
+    <!-- Zsnow -->
+    <div class="app-card">
+      <div class="app-card-top">
+        <div class="app-icon-placeholder">❄️</div>
+        <div class="app-meta">
+          <h2>Zsnow</h2>
+          <div class="app-id">io.github.storcke64.zsnow</div>
+        </div>
+      </div>
+      <p class="app-desc">A modern Wayland rebuild of the classic desktop snow program, complete with falling flakes, CLI controls, GUI launcher, and an HTML control panel.</p>
+      <div class="app-tags">
+        <span class="tag tag-orange">Wayland</span>
+        <span class="tag tag-blue">Flatpak</span>
+        <span class="tag tag-green">GUI & CLI</span>
+      </div>
+      <div class="app-card-actions">
+        <a href="#add-repo" class="btn-install">Install ↓</a>
+        <a href="https://github.com/storcke64/flatpak-repo" class="btn-link" target="_blank">Repo</a>
       </div>
     </div>
   </div>
@@ -563,9 +622,14 @@
 <div class="repo-banner" id="add-repo">
   <h3>Add Our Repository</h3>
   <p>Add the Storcke64 store to your system once and get all apps — plus automatic updates.</p>
-  <div class="code-block">flatpak remote-add --user --if-not-exists --no-gpg-verify storcke https://storcke64.github.io/flatpak-repo/
-</div>
-  <p style="font-size:0.85rem; opacity:0.75; margin:0">Then install: <code>flatpak install storcke com.storcke64.hts_time</code> · <code>flatpak install storcke io.github.storcke64.checkers</code></p>
+  <div class="code-block">flatpak remote-add --user --if-not-exists --no-gpg-verify storcke https://storcke64.github.io/flatpak-repo/</div>
+  <p class="install-list">
+    Then install any app:<br>
+    <code>flatpak install storcke com.storcke64.hts_time</code><br>
+    <code>flatpak install storcke com.storcke.checkers</code><br>
+    <code>flatpak install storcke io.github.storcke64.easyrename</code><br>
+    <code>flatpak install storcke io.github.storcke64.zsnow</code>
+  </p>
 </div>
 
 <div style="text-align:center; padding: 40px 20px; position:relative; z-index:1;">
@@ -590,7 +654,7 @@
 </div>
 
 <footer>
-  <p>Made with ❤️ for the Linux community  ·  <a href="https://github.com/storcke64">GitHub</a>  ·  © 2026 Storcke64</p>
+  <p>Made with ❤️ for the Linux community  ·  <a href="https://github.com/storcke64">GitHub</a>  ·  © 2026 Storcke64</p>
 </footer>
 
 </body>
