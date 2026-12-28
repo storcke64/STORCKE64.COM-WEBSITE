@@ -1,0 +1,140 @@
+<!-- Storcke64 Store — Linux Apps for Everyone (Zsnow hidden via HTML comment) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storcke64 Store — Linux Apps for Everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Cabin+Condensed:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root { --orange:#ff6b2b; --yellow:#ffcc00; --green:#22c55e; --blue:#3b82f6; --bg:#fffbf5; --surface:#ffffff; --text:#1a1a2e; --muted:#6b7280; --border:#e5e7eb; }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--text); font-family:"Nunito",sans-serif; font-weight:400; overflow-x:hidden; }
+    body::before { content:""; position:fixed; inset:0; background-image:radial-gradient(circle,#ff6b2b22 2px,transparent 2px),radial-gradient(circle,#ffcc0022 2px,transparent 2px),radial-gradient(circle,#3b82f622 2px,transparent 2px); background-size:60px 60px,90px 90px,75px 75px; background-position:0 0,30px 30px,15px 45px; pointer-events:none; z-index:0; }
+    nav { position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 5%; min-height:68px; background:rgba(255,251,245,0.95); backdrop-filter:blur(12px); border-bottom:2px solid var(--border); flex-wrap:wrap; }
+    .nav-brand { font-family:"Cabin Condensed",sans-serif; font-size:1.6rem; color:var(--orange); letter-spacing:1px; text-decoration:none; }
+    .nav-brand span { color:var(--text); }
+    .nav-links { display:flex; gap:8px; flex-wrap:wrap; }
+    .nav-link { text-decoration:none; color:var(--text); font-weight:800; font-size:0.88rem; padding:7px 13px; border-radius:999px; }
+    .nav-link.active { background:var(--orange); color:#fff; }
+    .nav-pill { background:var(--yellow); color:var(--text); font-size:0.75rem; font-weight:800; padding:6px 14px; border-radius:999px; letter-spacing:1px; text-transform:uppercase; }
+    #siteNotice { display:none; max-width:1100px; margin:16px auto 0; padding:12px 18px; border-radius:12px; background:#fef3c7; border:2px solid var(--yellow); font-weight:800; position:relative; z-index:2; }
+    .hero { position:relative; z-index:1; padding:80px 5% 60px; text-align:center; overflow:hidden; }
+    .hero-blob { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.25; z-index:-1; }
+    .hero-blob-1 { width:500px; height:500px; background:var(--orange); top:-100px; left:-100px; }
+    .hero-blob-2 { width:400px; height:400px; background:var(--blue); top:-80px; right:-80px; }
+    .hero-blob-3 { width:300px; height:300px; background:var(--yellow); bottom:-60px; left:50%; transform:translateX(-50%); }
+    .hero-badge { display:inline-block; background:var(--orange); color:#fff; font-size:0.8rem; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:6px 16px; border-radius:999px; margin-bottom:24px; }
+    .hero h1 { font-family:"Cabin Condensed",sans-serif; font-size:clamp(3rem,8vw,6rem); font-weight:700; line-height:1.0; color:var(--text); margin-bottom:20px; }
+    .hero h1 .highlight { color:var(--orange); position:relative; display:inline-block; }
+    .hero h1 .highlight::after { content:""; position:absolute; bottom:4px; left:0; right:0; height:6px; background:var(--yellow); border-radius:3px; z-index:-1; }
+    .hero p { font-size:1.2rem; color:var(--muted); max-width:560px; margin:0 auto 40px; line-height:1.7; font-weight:600; }
+    .hero-stats { display:flex; justify-content:center; gap:40px; margin-bottom:40px; }
+    .stat-num { font-family:"Cabin Condensed",sans-serif; font-size:2.5rem; font-weight:700; color:var(--orange); line-height:1; }
+    .stat-label { font-size:0.8rem; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:1px; }
+    .hero-cta { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+    .btn-primary { background:var(--orange); color:#fff; font-family:"Nunito",sans-serif; font-weight:800; font-size:1rem; padding:14px 28px; border-radius:12px; text-decoration:none; box-shadow:0 4px 0 #c44d15; }
+    .btn-secondary { background:var(--surface); color:var(--text); font-family:"Nunito",sans-serif; font-weight:800; font-size:1rem; padding:14px 28px; border-radius:12px; text-decoration:none; border:2px solid var(--border); }
+    .section { position:relative; z-index:1; max-width:1100px; margin:0 auto; padding:60px 5%; }
+    .section-header { display:flex; align-items:center; gap:16px; margin-bottom:32px; }
+    .section-title { font-family:"Cabin Condensed",sans-serif; font-size:2rem; font-weight:700; color:var(--text); }
+    .section-count { background:var(--yellow); color:var(--text); font-weight:800; font-size:0.9rem; padding:4px 12px; border-radius:999px; }
+    .app-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:24px; }
+    .app-card { background:var(--surface); border:2px solid var(--border); border-radius:20px; padding:28px; position:relative; overflow:hidden; display:flex; flex-direction:column; }
+    .app-card::before { content:""; position:absolute; top:0; left:0; right:0; height:4px; background:linear-gradient(90deg,var(--orange),var(--yellow)); }
+    .app-card-top { display:flex; align-items:center; gap:16px; margin-bottom:16px; }
+    .app-icon { width:120px; height:120px; border-radius:24px; object-fit:contain; flex-shrink:0; }
+    .app-icon-placeholder { width:120px; height:120px; border-radius:24px; background:linear-gradient(135deg,var(--orange),var(--yellow)); display:flex; align-items:center; justify-content:center; font-size:2.5rem; flex-shrink:0; }
+    .app-meta h2 { font-size:1.2rem; font-weight:800; color:var(--text); margin-bottom:4px; }
+    .app-id { font-size:0.75rem; font-weight:600; color:var(--muted); font-family:monospace; word-break:break-all; }
+    .app-desc { font-size:0.95rem; color:var(--muted); line-height:1.6; font-weight:600; margin-bottom:16px; }
+    .app-tags { display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; margin-bottom:20px; }
+    .tag { font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:999px; text-transform:uppercase; }
+    .tag-orange { background:#fff0ea; color:var(--orange); }
+    .tag-blue { background:#eff6ff; color:var(--blue); }
+    .tag-green { background:#f0fdf4; color:var(--green); }
+    .app-card-actions { display:flex; gap:10px; }
+    .btn-install { flex:1; display:block; text-align:center; background:var(--orange); color:#fff; font-weight:800; font-size:0.9rem; padding:11px 16px; border-radius:10px; text-decoration:none; box-shadow:0 3px 0 #c44d15; }
+    .btn-link { display:flex; align-items:center; justify-content:center; border:2px solid var(--border); color:var(--muted); font-weight:700; font-size:0.85rem; padding:11px 14px; border-radius:10px; text-decoration:none; }
+    .repo-banner { position:relative; z-index:1; background:linear-gradient(135deg,var(--orange) 0%,#ff9f45 100%); margin:0 5% 60px; border-radius:24px; padding:48px; color:#fff; overflow:hidden; }
+    .repo-banner h3 { font-family:"Cabin Condensed",sans-serif; font-size:2rem; font-weight:700; margin-bottom:8px; }
+    .repo-banner p { font-size:1rem; font-weight:600; opacity:0.9; margin-bottom:24px; max-width:680px; }
+    .code-block { background:rgba(0,0,0,0.25); border-radius:10px; padding:14px 20px; font-family:monospace; font-size:0.9rem; color:#fff; margin-bottom:12px; overflow-x:auto; white-space:nowrap; max-width:720px; }
+    .install-list { font-size:0.85rem; opacity:0.9; margin:0; line-height:1.9; }
+    .install-list code { background:rgba(0,0,0,0.2); padding:2px 7px; border-radius:6px; white-space:nowrap; }
+    footer { position:relative; z-index:1; background:var(--text); color:rgba(255,255,255,0.5); text-align:center; padding:40px 20px; font-size:0.85rem; font-weight:600; }
+    footer a { color:var(--orange); text-decoration:none; }
+  </style>
+</head>
+<body data-page-id="page-2">
+<nav><a href="index.html" class="nav-brand">Storcke64<span> Store</span></a><div class="nav-links" id="navLinks"></div><span class="nav-pill">Linux Apps</span></nav>
+<div id="siteNotice"></div>
+<section class="hero">
+  <div class="hero-blob hero-blob-1"></div><div class="hero-blob hero-blob-2"></div><div class="hero-blob hero-blob-3"></div>
+  <div class="hero-badge">Open Source · Free · Linux</div>
+  <h1>Great apps for<br>the <span class="highlight">Linux desktop</span></h1>
+  <p>A curated repository with independent Linux applications. Add the repo once and install any app.</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">Apps</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Open Source</div></div>
+    <div class="stat"><div class="stat-num">Free</div><div class="stat-label">Always</div></div>
+  </div>
+  <div class="hero-cta"><a href="#apps" class="btn-primary">Browse Apps</a><a href="#add-repo" class="btn-secondary">Add Repository</a></div>
+</section>
+<div class="section" id="apps">
+  <div class="section-header"><div class="section-title">Featured Apps</div><span class="section-count">3 apps</span></div>
+  <div class="app-grid">
+    <div class="app-card">
+      <div class="app-card-top">
+        <img src="https://storcke64.github.io/flatpak-repo/icons/com.storcke64.hts_time.png" alt="HTS Time System" class="app-icon" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="app-icon-placeholder" style="display:none">HTS</div>
+        <div class="app-meta"><h2>HTS Time System</h2><div class="app-id">io.github.storcke64.hts_time</div></div>
+      </div>
+      <p class="app-desc">An infinite, cyclical deep-time calendar spanning 40,000 years of human history. Features a live clock, global timezone ledger, video screensaver, and QR code output.</p>
+      <div class="app-tags"><span class="tag tag-orange">Clock</span><span class="tag tag-blue">Screensaver</span><span class="tag tag-green">MIT License</span></div>
+      <div class="app-card-actions"><a href="https://storcke64.github.io/flatpak-repo/com.storcke64.hts_time.flatpakref" class="btn-install">Install</a><a href="https://github.com/storcke64/hts-time" class="btn-link" target="_blank">GitHub</a><a href="https://storcke64.github.io/flatpak-repo/" class="btn-link" target="_blank">Repo</a></div>
+    </div>
+    <div class="app-card">
+      <div class="app-card-top">
+        <img src="https://raw.githubusercontent.com/storcke64/checkers/v1.0.0/io.github.storcke64.checkers.png" alt="Royal Heirloom Checkers" class="app-icon" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="app-icon-placeholder" style="display:none">CHK</div>
+        <div class="app-meta"><h2>Royal Heirloom Checkers</h2><div class="app-id">io.github.storcke64.checkers</div></div>
+      </div>
+      <p class="app-desc">A classic, beautifully crafted checkers game designed for the Linux desktop. Easy to pick up, smooth to play, and built for timeless tabletop fun.</p>
+      <div class="app-tags"><span class="tag tag-orange">Board Game</span><span class="tag tag-blue">Flatpak</span><span class="tag tag-green">MIT License</span></div>
+      <div class="app-card-actions"><a href="https://storcke64.github.io/flatpak-repo/com.storcke.checkers.flatpakref" class="btn-install">Install</a><a href="https://github.com/storcke64/checkers" class="btn-link" target="_blank">GitHub</a><a href="https://github.com/storcke64/checkers/releases/tag/v1.0.0" class="btn-link" target="_blank">v1.0.0</a></div>
+    </div>
+    <div class="app-card">
+      <div class="app-card-top">
+        <div class="app-icon-placeholder">REN</div>
+        <div class="app-meta"><h2>Easy Rename</h2><div class="app-id">io.github.storcke64.easyrename</div></div>
+      </div>
+      <p class="app-desc">A focused file renaming dialog with separate fields for the filename and extension, plus a live Before -> After preview so you can rename files cleanly and fast.</p>
+      <div class="app-tags"><span class="tag tag-orange">Utility</span><span class="tag tag-blue">Flatpak</span><span class="tag tag-green">GTK / Libadwaita</span></div>
+      <div class="app-card-actions"><a href="https://storcke64.github.io/flatpak-repo/io.github.storcke64.easyrename.flatpakref" class="btn-install">Install</a><a href="https://github.com/storcke64/flatpak-repo" class="btn-link" target="_blank">Repo</a></div>
+    </div>
+    <!-- HIDDEN TEMPORARILY: Zsnow (uncomment when promoted back to master)
+    <div class="app-card">
+      <div class="app-card-top">
+        <div class="app-icon-placeholder">ZSN</div>
+        <div class="app-meta"><h2>Zsnow</h2><div class="app-id">io.github.storcke64.zsnow</div></div>
+      </div>
+      <p class="app-desc">A modern Wayland rebuild of the classic desktop snow program, complete with falling flakes, CLI controls, GUI launcher, and an HTML control panel.</p>
+      <div class="app-tags"><span class="tag tag-orange">Wayland</span><span class="tag tag-blue">Flatpak</span><span class="tag tag-green">GUI & CLI</span></div>
+      <div class="app-card-actions"><a href="https://storcke64.github.io/flatpak-repo/io.github.storcke64.zsnow.flatpakref" class="btn-install">Install</a><a href="https://github.com/storcke64/flatpak-repo" class="btn-link" target="_blank">Repo</a></div>
+    </div>
+    -->
+  </div>
+</div>
+<div class="repo-banner" id="add-repo">
+  <h3>Add Our Repository</h3>
+  <p>Add the Storcke64 store to your system once and get all apps — plus automatic updates.</p>
+  <div class="code-block">flatpak remote-add --user --if-not-exists --no-gpg-verify storcke https://storcke64.github.io/flatpak-repo/</div>
+  <p class="install-list">Then install any app:<br><code>flatpak install storcke io.github.storcke64.hts_time</code><br><code>flatpak install storcke io.github.storcke64.checkers</code><br><code>flatpak install storcke io.github.storcke64.easyrename</code><!-- <br><code>flatpak install storcke io.github.storcke64.zsnow</code> --></p>
+</div>
+<footer><p>Made for the Linux community · <a href="https://github.com/storcke64">GitHub</a> · © 2026 Storcke64</p></footer>
+<script src="site.js"></script>
+</body>
+</html>

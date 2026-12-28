@@ -1,0 +1,39 @@
+<!-- Storcke64 Multi-Page Site — guides.html (Page 3) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Storcke64 Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Cabin+Condensed:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root { --orange:#ff6b2b; --yellow:#ffcc00; --bg:#fffbf5; --surface:#ffffff; --text:#1a1a2e; --muted:#6b7280; --border:#e5e7eb; }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:"Nunito",sans-serif; }
+    nav { position:sticky; top:0; z-index:100; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 5%; min-height:68px; background:rgba(255,251,245,0.95); border-bottom:2px solid var(--border); flex-wrap:wrap; }
+    .nav-brand { font-family:"Cabin Condensed",sans-serif; font-size:1.6rem; color:var(--orange); text-decoration:none; }
+    .nav-brand span { color:var(--text); }
+    .nav-links { display:flex; gap:8px; flex-wrap:wrap; }
+    .nav-link { text-decoration:none; color:var(--text); font-weight:800; font-size:0.88rem; padding:7px 13px; border-radius:999px; }
+    .nav-link.active { background:var(--orange); color:#fff; }
+    .nav-pill { background:var(--yellow); font-size:0.75rem; font-weight:800; padding:6px 14px; border-radius:999px; text-transform:uppercase; }
+    #siteNotice { display:none; max-width:1100px; margin:16px auto 0; padding:12px 18px; border-radius:12px; background:#fef3c7; border:2px solid var(--yellow); font-weight:800; }
+    .hero { padding:64px 5% 32px; text-align:center; }
+    .hero h1 { font-family:"Cabin Condensed",sans-serif; font-size:3rem; }
+    .section { max-width:1100px; margin:0 auto; padding:24px 5% 60px; }
+    .card { background:var(--surface); border:2px solid var(--border); border-radius:20px; padding:28px; line-height:1.7; }
+    code { background:#f3f4f6; padding:2px 6px; border-radius:6px; }
+    footer { background:var(--text); color:rgba(255,255,255,0.55); text-align:center; padding:36px 20px; font-size:0.85rem; }
+    footer a { color:var(--orange); text-decoration:none; }
+  </style>
+</head>
+<body data-page-id="page-4">
+  <nav><a href="index.html" class="nav-brand">Storcke64<span> Store</span></a><div class="nav-links" id="navLinks"></div><span class="nav-pill">Page 3</span></nav>
+  <div id="siteNotice"></div>
+  <section class="hero"><h1>About</h1></section>
+  <div class="section"><div class="card">Remote name: <code>storcke</code> · Repo URL: <code>https://storcke64.github.io/flatpak-repo/</code></div></div>
+  <footer><p>Made for the Linux community · <a href="https://github.com/storcke64">GitHub</a> · © 2026 Storcke64</p></footer>
+  <script src="site.js"></script>
+</body>
+</html>
